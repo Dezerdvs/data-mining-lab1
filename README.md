@@ -1,5 +1,7 @@
 # FleetTrack Pro — Vehicle Fuel Telemetry & Anomaly Detection
 
+![CI](https://github.com/Dezerdvs/data-mining-lab1/actions/workflows/ci.yml/badge.svg)
+
 A minimal simulation of an IoT fleet-tracking pipeline: a vehicle sensor emits telemetry (speed, fuel level) as JSON, and a "server" processes each reading to detect a likely fuel theft/leak event.
 
 ## What it does
